@@ -69,4 +69,4 @@ Create `hello.py` with `print("environment: done")` and run `python hello.py`. F
 | Notebook can't import pandas | Wrong kernel: pick the `.venv` interpreter/kernel (step 5). |
 | Installed packages "disappear" | You opened a new terminal and the venv isn't active. Activate it again (step 4). |
 
-Next: the SQL practice in this repo → [`../../README.md`](../../README.md).
+Next: SQL practice with FIFA data → [`../../01_sql-fifa/README.md`](../../01_sql-fifa/README.md).

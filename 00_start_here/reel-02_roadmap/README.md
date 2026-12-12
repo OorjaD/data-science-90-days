@@ -7,4 +7,4 @@ The one final roadmap behind the series: **SQL + BigQuery → databases → Pyth
 How to use it:
 - Follow the days in order, but treat the schedule as a guide, not a deadline. A missed day is not failure.
 - Aim for 60–90 minutes a day: 15–25 min learning, 35–55 min hands-on, 5–10 min notes or a GitHub commit.
-- Use one dataset throughout where you can. This repo's FIFA dataset covers the SQL phase (Reels 4–7).
+- Use one dataset throughout where you can. The FIFA dataset in [`01_sql-fifa`](../../01_sql-fifa/) covers the SQL phase (Reels 4–7).

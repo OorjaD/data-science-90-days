@@ -1,5 +1,6 @@
 fifa.db
-data/fifa21 raw data v2.csv
-data/players_clean.csv
+01_sql-fifa/data/fifa21 raw data v2.csv
+01_sql-fifa/data/players_clean.csv
 __pycache__/
 .DS_Store
+.venv/
