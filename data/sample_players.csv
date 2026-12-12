@@ -1,0 +1,126 @@
+ID,Name,LongName,photoUrl,playerUrl,Nationality,Age,↓OVA,POT,Club,Contract,Positions,Height,Weight,Preferred Foot,BOV,Best Position,Joined,Loan Date End,Value,Wage,Release Clause,Attacking,Crossing,Finishing,Heading Accuracy,Short Passing,Volleys,Skill,Dribbling,Curve,FK Accuracy,Long Passing,Ball Control,Movement,Acceleration,Sprint Speed,Agility,Reactions,Balance,Power,Shot Power,Jumping,Stamina,Strength,Long Shots,Mentality,Aggression,Interceptions,Positioning,Vision,Penalties,Composure,Defending,Marking,Standing Tackle,Sliding Tackle,Goalkeeping,GK Diving,GK Handling,GK Kicking,GK Positioning,GK Reflexes,Total Stats,Base Stats,W/F,SM,A/W,D/W,IR,PAC,SHO,PAS,DRI,DEF,PHY,Hits
+100000,L. Moreau,Lucas Moreau,https://cdn.example.com/players/100000.png,http://sofifa.com/player/100000/lucas-moreau/210006/,France,27,91,91,"
+
+
+
+Lakeshore FC",2017 ~ 2025,ST CF,183cm,78kg,Right,91,ST,"Jul 1, 2017",,€103.5M,€350K,€190.2M,62,39,44,85,83,49,49,79,37,62,82,84,91,61,74,63,37,56,69,66,79,42,76,58,36,44,82,87,40,42,86,36,64,45,70,81,56,60,66,44,46,1572,331,4 ★,5★,Low,Low,4 ★,84,47,48,78,86,92,2.1K
+100001,D. Okafor,Daniel Okafor,https://cdn.example.com/players/100001.png,http://sofifa.com/player/100001/daniel-okafor/210006/,Nigeria,24,86,90,"
+
+
+
+Lakeshore FC",2019 ~ 2024,RW LW,"5'10""",159lbs,Left,86,RW,"Aug 15, 2019",,€61M,€120K,€112.8M,40,45,80,80,66,35,66,39,70,73,82,68,49,71,73,55,70,74,42,46,77,45,75,57,88,56,57,83,73,54,50,41,45,39,87,46,84,62,58,45,78,2182,363,3 ★,4★,Low,Medium,2 ★,45,82,72,35,91,57,1.2K
+100002,K. Tanaka,Kenji Tanaka,https://cdn.example.com/players/100002.png,http://sofifa.com/player/100002/kenji-tanaka/210006/,Japan,29,82,82,"
+
+
+
+Riverside Athletic",2016 ~ 2023,CM CAM,175cm,70kg,Right,82,CM,"Jan 30, 2016",,€24.5M,€65K,€41.9M,45,60,39,90,56,76,92,44,44,82,81,65,38,51,43,76,68,81,65,36,48,92,88,58,85,44,91,58,73,84,62,66,72,92,89,65,54,43,69,72,52,1763,474,4 ★,3★,Low,Medium,2 ★,80,36,51,72,55,76,540
+100003,M. Silva,Mateus Silva,https://cdn.example.com/players/100003.png,http://sofifa.com/player/100003/mateus-silva/210006/,Brazil,22,84,92,"
+
+
+
+Real Montaña","Jun 30, 2021 On Loan",LW,"5'8""",148lbs,Right,84,LW,"Aug 1, 2020","Jun 30, 2021",€55M,€80K,€0,54,69,55,60,66,91,49,74,45,46,46,89,59,47,80,82,70,83,37,73,80,67,90,82,84,38,85,35,59,64,90,39,60,83,71,46,89,80,49,51,79,2086,325,5 ★,5★,Low,Medium,3 ★,54,81,92,53,87,67,3.4K
+100004,J. Becker,Jonas Becker,https://cdn.example.com/players/100004.png,http://sofifa.com/player/100004/jonas-becker/210006/,Germany,31,85,85,"
+
+
+
+Riverside Athletic",2015 ~ 2022,CB,191cm,86kg,Right,85,CB,"Jul 1, 2015",,€28M,€110K,€46.2M,39,55,77,61,41,90,39,76,39,75,87,86,83,63,67,74,36,78,76,80,63,65,68,67,59,91,60,39,49,36,38,77,62,37,50,52,80,72,87,60,81,1881,454,3 ★,2★,High,Medium,3 ★,66,49,75,76,40,37,870
+100005,A. Fernández,Agustín Fernández,https://cdn.example.com/players/100005.png,http://sofifa.com/player/100005/agustin-fernandez/210006/,Argentina,33,83,83,"
+
+
+
+Puerto Azul CF",2018 ~ 2021,CAM CM,170cm,68kg,Left,83,CAM,"Jul 10, 2018",,€9.5M,€45K,€0,59,87,68,80,35,45,55,47,54,91,60,80,44,40,70,46,40,68,54,74,59,82,82,64,41,45,80,62,48,78,56,58,76,72,78,47,51,40,36,55,67,1911,411,3 ★,4★,Medium,Medium,3 ★,50,73,79,52,80,59,410
+100006,S. Diallo,Sadio Diallo,https://cdn.example.com/players/100006.png,http://sofifa.com/player/100006/sadio-diallo/210006/,Senegal,25,80,86,"
+
+
+
+North Coast United",2020 ~ 2025,CDM CM,"6'1""",176lbs,Right,80,CDM,"Sep 2, 2020",,€21M,€38K,€39.4M,67,72,37,60,73,63,79,63,50,35,69,44,41,54,47,64,58,92,35,58,45,43,71,85,87,62,68,88,38,54,47,61,60,91,70,50,49,71,86,87,88,1655,315,3 ★,2★,Low,High,1 ★,39,40,62,92,88,82,95
+100007,T. Walker,Tom Walker,https://cdn.example.com/players/100007.png,http://sofifa.com/player/100007/tom-walker/210006/,England,19,72,88,"
+
+
+
+North Coast United",2020 ~ 2026,RB,178cm,72kg,Right,72,RB,"Jul 1, 2020",,€4.2M,€9K,€9.8M,86,39,77,39,46,67,41,78,88,47,58,52,57,38,45,37,72,66,52,78,85,76,60,45,37,41,49,57,69,51,61,47,79,47,81,68,62,40,55,87,49,1665,413,3 ★,2★,Medium,Medium,1 ★,75,75,76,46,36,80,
+100008,R. Costa,Rúben Costa,https://cdn.example.com/players/100008.png,http://sofifa.com/player/100008/ruben-costa/210006/,Portugal,28,81,81,"
+
+
+
+Puerto Azul CF",2019 ~ 2023,GK,190cm,84kg,Right,81,GK,"Jul 1, 2019",,€15M,€40K,€27.1M,57,46,74,51,73,36,83,59,76,82,45,46,69,67,91,61,48,49,67,70,53,84,63,82,84,91,58,40,50,60,73,46,57,69,77,87,90,58,71,43,36,1625,341,3 ★,1★,Low,Medium,2 ★,82,41,48,69,68,58,300
+100009,E. Haddad,Elias Haddad,https://cdn.example.com/players/100009.png,http://sofifa.com/player/100009/elias-haddad/210006/,Morocco,26,79,82,"
+
+
+
+Real Montaña",2018 ~ 2022,LB LWB,"5'9""",152lbs,Left,79,LB,"Jan 5, 2018",,€11.5M,€30K,€20.4M,69,89,64,48,37,85,87,56,72,63,86,54,82,43,81,49,45,59,44,60,37,35,84,77,90,72,53,71,88,64,47,66,49,90,81,70,86,83,65,78,38,1762,326,3 ★,3★,Low,High,1 ★,57,59,71,75,63,73,120
+100010,J. Kim,Ji-ho Kim,https://cdn.example.com/players/100010.png,http://sofifa.com/player/100010/ji-ho-kim/210006/,Korea Republic,23,76,84,"
+
+
+
+Harbour City",2020 ~ 2024,ST,181cm,75kg,Right,76,ST,"Feb 1, 2020",,€6.5M,€14K,€12.9M,83,88,51,41,78,74,53,76,48,67,48,43,66,84,80,66,48,37,78,92,56,76,68,58,35,47,88,44,53,38,51,79,87,61,38,42,83,91,73,76,67,1646,388,4 ★,3★,Low,Medium,1 ★,67,69,70,58,62,75,64
+100011,N. Brooks,Noah Brooks,https://cdn.example.com/players/100011.png,http://sofifa.com/player/100011/noah-brooks/210006/,Canada,21,70,83,"
+
+
+
+Harbour City",2019 ~ 2023,LW RW,175cm,69kg,Left,70,LW,"Mar 3, 2019",,€2.6M,€6K,€5.1M,92,72,82,40,57,66,44,45,35,86,52,55,79,56,54,48,38,64,46,47,44,35,74,45,89,44,49,70,42,45,69,76,42,75,60,42,83,42,48,79,79,2179,302,3 ★,4★,Low,Low,1 ★,73,71,41,50,48,62,1.1K
+100012,P. de Vries,Pieter de Vries,https://cdn.example.com/players/100012.png,http://sofifa.com/player/100012/pieter-de-vries/210006/,Netherlands,30,83,83,"
+
+
+
+Lakeshore FC",2018 ~ 2022,CB,"6'3""",190lbs,Left,83,CB,"Aug 9, 2018",,€24M,€140K,€44.4M,40,84,51,84,65,81,51,68,87,45,53,56,58,77,66,76,51,59,86,53,38,42,53,72,40,66,55,87,85,43,83,81,44,54,54,59,42,52,77,78,63,1703,311,3 ★,2★,Medium,Low,3 ★,67,79,41,75,65,48,700
+100013,C. Ramírez,Carlos Ramírez,https://cdn.example.com/players/100013.png,http://sofifa.com/player/100013/carlos-ramirez/210006/,Spain,34,80,80,"
+
+
+
+Puerto Azul CF",Free,CM,174cm,71kg,Right,80,CM,,,€0,€0,€0,49,89,76,63,50,82,57,68,89,59,47,52,79,73,92,88,46,79,58,65,44,56,58,92,92,89,76,44,53,78,83,84,79,78,82,40,91,38,50,81,54,1736,331,4 ★,3★,Low,Low,3 ★,60,36,75,71,52,52,45
+100014,B. Hoxha,Besart Hoxha,https://cdn.example.com/players/100014.png,http://sofifa.com/player/100014/besart-hoxha/210006/,Kosovo,24,71,77,"
+
+
+
+North Coast United",2019 ~ 2022,CM,180cm,74kg,Right,71,CM,"Jul 1, 2019",,€2.1M,€5K,€3.9M,68,59,38,43,80,35,83,40,45,64,42,83,65,38,39,75,55,42,46,67,72,53,76,63,90,80,53,61,84,60,81,70,42,52,57,35,79,61,88,85,91,2147,341,3 ★,2★,Medium,High,1 ★,89,57,43,68,57,76,22
+100015,G. Martina,Gino Martina,https://cdn.example.com/players/100015.png,http://sofifa.com/player/100015/gino-martina/210006/,Curacao,27,68,68,"
+
+
+
+Harbour City",2018 ~ 2021,CF,177cm,73kg,Right,68,CF,"Jul 1, 2018",,€850K,€3K,€1.5M,78,70,49,89,43,89,55,74,80,45,73,83,47,41,46,81,54,61,51,55,48,81,60,59,85,85,89,53,82,81,37,50,54,55,49,54,87,62,84,90,47,1586,442,3 ★,3★,Medium,Medium,1 ★,85,46,46,81,74,63,15
+100016,M. Johnson,Marcus Johnson,https://cdn.example.com/players/100016.png,http://sofifa.com/player/100016/marcus-johnson/210006/,United States,26,77,79,"
+
+
+
+Riverside Athletic","Jun 30, 2021 On Loan",CAM,"5'11""",165lbs,Right,77,CAM,"Jan 20, 2021","Jun 30, 2021",€8M,€25K,€0,63,40,71,61,58,73,90,60,85,63,66,82,51,46,71,54,75,83,49,54,39,44,45,61,76,55,70,51,84,57,60,69,82,42,58,69,67,38,40,76,47,2085,380,3 ★,3★,High,Low,1 ★,88,50,77,70,65,52,260
+100017,O. Bale,Owen Bale,https://cdn.example.com/players/100017.png,http://sofifa.com/player/100017/owen-bale/210006/,Wales,29,78,78,"
+
+
+
+Harbour City",2017 ~ 2022,RM RW,183cm,74kg,Left,78,RM,"Jul 1, 2017",,€9M,€28K,€15.3M,46,51,88,83,65,62,73,69,52,50,67,51,40,90,73,76,86,75,42,89,53,71,39,48,69,45,79,35,67,84,70,67,86,85,75,50,75,62,79,61,78,2172,366,3 ★,4★,High,Low,2 ★,62,47,35,80,53,59,430
+100018,F. Rossi,Federico Rossi,https://cdn.example.com/players/100018.png,http://sofifa.com/player/100018/federico-rossi/210006/,Italy,20,74,86,"
+
+
+
+Real Montaña",2020 ~ 2025,CB,188cm,80kg,Right,74,CB,"Jul 1, 2020",,€6M,€7K,€14.6M,78,45,92,49,90,46,41,56,76,85,49,45,84,72,46,55,73,68,81,78,73,40,37,38,89,78,65,87,90,71,73,46,45,60,59,87,54,64,85,37,45,2159,431,2 ★,2★,Low,High,1 ★,45,60,86,59,56,42,88
+100019,A. Mensah,Abena Mensah,https://cdn.example.com/players/100019.png,http://sofifa.com/player/100019/abena-mensah/210006/,Ghana,22,73,81,"
+
+
+
+Lakeshore FC",2020 ~ 2024,ST,179cm,76kg,Right,73,ST,"Jul 1, 2020",,€3.8M,€8K,€8.2M,83,84,68,71,51,44,57,68,66,40,55,88,41,64,60,61,76,63,87,65,83,53,91,74,86,38,61,50,76,38,84,85,82,80,71,51,50,65,51,52,71,1870,372,3 ★,3★,High,Medium,1 ★,62,59,92,56,91,91,1.6K
+100020,V. Novak,Viktor Novak,https://cdn.example.com/players/100020.png,http://sofifa.com/player/100020/viktor-novak/210006/,Croatia,32,82,82,"
+
+
+
+Riverside Athletic",2014 ~ 2021,CM CDM,"5'11""",172lbs,Right,82,CM,"Jul 1, 2014",,€12M,€95K,€0,68,51,39,85,89,43,46,69,82,39,47,58,75,60,68,70,67,60,66,41,92,68,83,92,44,40,86,74,60,80,66,47,61,85,49,49,52,87,48,36,45,2096,368,4 ★,3★,Medium,High,3 ★,73,79,82,47,71,42,510
+100021,Y. Benali,Youssef Benali,https://cdn.example.com/players/100021.png,http://sofifa.com/player/100021/youssef-benali/210006/,Algeria,25,75,80,"
+
+
+
+Puerto Azul CF",2019 ~ 2024,RB RWB,176cm,70kg,Right,75,RB,"Aug 1, 2019",,€4.9M,€12K,€9.1M,92,43,37,66,70,72,59,55,80,64,80,83,40,72,89,52,87,75,78,38,51,82,55,54,46,81,37,43,73,92,45,71,37,87,51,67,89,45,59,74,68,1756,318,3 ★,2★,Medium,Medium,1 ★,75,85,40,85,68,57,40
+100022,H. Larsen,Henrik Larsen,https://cdn.example.com/players/100022.png,http://sofifa.com/player/100022/henrik-larsen/210006/,Denmark,28,79,79,"
+
+
+
+North Coast United",2018 ~ 2023,GK,"6'4""",198lbs,Right,79,GK,"Jul 1, 2018",,€7.5M,€22K,€13.9M,68,35,65,51,39,44,46,51,88,37,43,76,77,71,49,65,75,75,88,47,47,58,89,65,55,38,90,44,43,76,57,53,61,77,52,54,58,59,58,48,90,2151,438,3 ★,1★,Low,Medium,1 ★,90,70,37,91,85,52,75
+100023,I. Petrov,Ivan Petrov,https://cdn.example.com/players/100023.png,http://sofifa.com/player/100023/ivan-petrov/210006/,Russia,30,76,76,"
+
+
+
+Harbour City",2016 ~ 2021,LB,181cm,77kg,Left,76,LB,"Jan 15, 2016",,€3.2M,€15K,€0,64,89,68,44,88,68,62,62,78,76,49,44,68,90,68,69,37,56,65,42,70,67,62,55,51,62,42,53,92,36,51,50,54,65,87,78,46,39,56,56,64,1691,454,2 ★,2★,Low,Low,1 ★,62,57,79,87,65,49,
+100000,L. Moreau,Lucas Moreau,https://cdn.example.com/players/100000.png,http://sofifa.com/player/100000/lucas-moreau/210006/,France,27,91,91,"
+
+
+
+Lakeshore FC",2017 ~ 2025,ST CF,183cm,78kg,Right,91,ST,"Jul 1, 2017",,€103.5M,€350K,€190.2M,90,65,59,55,40,47,59,54,71,74,87,49,68,38,85,55,58,54,78,69,85,55,73,75,36,46,77,83,35,59,54,63,42,85,83,88,45,78,81,81,39,2082,320,4 ★,5★,Medium,High,4 ★,74,78,60,45,74,48,2.1K

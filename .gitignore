@@ -1,0 +1,5 @@
+fifa.db
+data/fifa21 raw data v2.csv
+data/players_clean.csv
+__pycache__/
+.DS_Store
