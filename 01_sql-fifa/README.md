@@ -29,8 +29,8 @@ Each part has:
 
 ```bash
 # 1. Get the repo (or click "Fork" first so you can push your own answers)
-git clone https://github.com/OorjaD/REPO_NAME.git
-cd REPO_NAME/01_sql-fifa
+git clone https://github.com/OorjaD/data-science-90-days.git
+cd data-science-90-days/01_sql-fifa
 
 # 2. Load the data into a local database (fifa.db)
 python setup/load_data.py            # use python3 on Mac/Linux if python doesn't work
