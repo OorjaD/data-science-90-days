@@ -4,3 +4,5 @@ fifa.db
 __pycache__/
 .DS_Store
 .venv/
+02_cricket-toss/data/*.json
+02_cricket-toss/data/*.zip

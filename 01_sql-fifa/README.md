@@ -1,8 +1,6 @@
 # ⚽ 01 · Learn SQL with FIFA — from messy data to a scouting report
 
-> Part of the **90-day data + AI challenge** (see the [main README](../README.md)). This folder is self-contained: `cd 01_sql-fifa` before running the commands below.
-
-Part of my **90-day data + AI challenge** on Instagram ([@oorja.dorkar](https://instagram.com/oorja.dorkar)). The reels show the highlights; **this repo is where you actually learn**: every step is written out, commented and runnable.
+> Part of the **90-day data + AI challenge** (see the [main README](../README.md)). This folder is self-contained: `cd 01_sql-fifa` before running the commands below. Every step is written out, commented and runnable.
 
 You'll take the messiest FIFA 21 dataset on Kaggle (~19k players, 77 columns), clean it with SQL, and answer real scouting questions. No prior SQL needed.
 
@@ -10,11 +8,11 @@ You'll take the messiest FIFA 21 dataset on Kaggle (~19k players, 77 columns), c
 
 ## What you'll learn
 
-| Part | Reel | Roadmap days | You'll learn | Ends with |
+| Part | Day | Roadmap days | You'll learn | Ends with |
 |---|---|---|---|---|
-| [1 · Explore](part1_explore/) | Reel 5 | Days 1–5 | tables & data types, `SELECT` `WHERE` `ORDER BY`, `DISTINCT` `LIMIT` aliases, `COUNT` `SUM` `AVG` `MIN` `MAX`, `GROUP BY` vs `HAVING` | Why `SUM(value)` = 0 😅 |
-| [2 · Clean](part2_clean/) | Reel 6 | Days 8–10 | duplicates, NULL vs empty, `TRIM` `REPLACE` `SUBSTR` `INSTR`, `CASE WHEN`, `COALESCE`, unit conversion, text → dates, CTEs, data-quality checks | A clean, typed table |
-| [3 · Analyse](part3_analyse/) | Reel 7 | Days 6–7, 10–14 | `INNER` / `LEFT` / `FULL` joins, subqueries vs CTEs, `ROW_NUMBER` `RANK` running totals, BigQuery | A 5-question scouting report |
+| [1 · Explore](part1_explore/) | Days 4–5 | Days 1–5 | tables & data types, `SELECT` `WHERE` `ORDER BY`, `DISTINCT` `LIMIT` aliases, `COUNT` `SUM` `AVG` `MIN` `MAX`, `GROUP BY` vs `HAVING` | Why `SUM(value)` = 0 😅 |
+| [2 · Clean](part2_clean/) | Day 6 | Days 8–10 | duplicates, NULL vs empty, `TRIM` `REPLACE` `SUBSTR` `INSTR`, `CASE WHEN`, `COALESCE`, unit conversion, text → dates, CTEs, data-quality checks | A clean, typed table |
+| [3 · Analyse](part3_analyse/) | Next | Days 6–7, 10–14 | `INNER` / `LEFT` / `FULL` joins, subqueries vs CTEs, `ROW_NUMBER` `RANK` running totals, BigQuery | A 5-question scouting report |
 
 Each part has:
 - `lesson.sql` — step-by-step, every query explained in comments. **Start here.**

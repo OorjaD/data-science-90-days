@@ -1,4 +1,4 @@
-# Reel 3 · Quick setup: VS Code + Python + a virtual environment
+# Day 3 · Quick setup: VS Code + Python + a virtual environment
 
 About 15 minutes. After this you can run Python and notebooks, and every project gets its own clean set of packages.
 
