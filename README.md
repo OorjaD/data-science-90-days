@@ -11,6 +11,9 @@ Step-by-step tutorials, datasets and exercises, one day at a time. Every step is
 | 5 | [`day-05_sql-aggregates`](day-05_sql-aggregates/) | Totals, averages, `GROUP BY`, and why the total value came out as zero |
 | 6 | [`day-06_clean-data`](day-06_clean-data/) | Clean the data: text prices become real numbers |
 | 7 | [`day-07_cricket-toss`](day-07_cricket-toss/) | Test "win the toss, win the match" on real IPL data, in plain Python |
+| 8 | [`day-08_ipl-batter-stats`](day-08_ipl-batter-stats/) | IPL data: one row per batter (runs, balls, boundaries, dismissals) |
+| 9 | [`day-09_player-score`](day-09_player-score/) | Build your own player score from three numbers |
+| 10 | [`day-10_change-the-weights`](day-10_change-the-weights/) | Change only the weights and watch a rank move |
 | Bonus | [`bonus_sql-scouting-report`](bonus_sql-scouting-report/) | Joins, CTEs, window functions and a mini-project |
 
 Shared files for the FIFA days: [`data/`](data/) (datasets) and [`setup/`](setup/) (scripts that build the local database).
