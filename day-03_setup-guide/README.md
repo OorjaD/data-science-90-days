@@ -61,6 +61,8 @@ Then create an empty repo on github.com and follow the two commands it shows (`g
 ## 9. Test it
 Create `hello.py` with `print("environment: done")` and run `python hello.py`. For a notebook: new file `test.ipynb` → pick the `.venv` kernel → run a cell.
 
+Or copy [`check_setup.py`](check_setup.py) into your project and run it. It tells you if Python, the virtual environment and git are all set.
+
 ## Common problems
 | Problem | Fix |
 |---|---|
