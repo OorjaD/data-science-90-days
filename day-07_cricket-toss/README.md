@@ -1,4 +1,4 @@
-# 🏏 02 · Does winning the toss win the match? (IPL data)
+# 🏏 Day 7 · Does winning the toss win the match? (IPL data)
 
 Everyone says "win the toss, win the match". Let's test it on real data. About 20 minutes, no extra packages.
 

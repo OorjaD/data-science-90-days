@@ -1,4 +1,4 @@
-# Part 3 · Exercises — Analyse
+# Scouting report · Exercises — Analyse
 
 Use `players_final` and `nation_confederation`.
 

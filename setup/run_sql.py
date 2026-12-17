@@ -2,8 +2,8 @@
 Run a .sql file against fifa.db and print every result.
 
 Usage (from the repo root):
-    python setup/run_sql.py part1_explore/lesson.sql
-    python setup/run_sql.py part1_explore/lesson.sql --max-rows 50
+    python setup/run_sql.py day-04_sql-basics/lesson.sql
+    python setup/run_sql.py day-04_sql-basics/lesson.sql --max-rows 50
 
 Each statement is printed with the comment above it, then its result as a small table.
 Tip: you learn more by typing the queries yourself in DB Browser for SQLite -

@@ -1,8 +1,8 @@
 fifa.db
-01_sql-fifa/data/fifa21 raw data v2.csv
-01_sql-fifa/data/players_clean.csv
+data/fifa21 raw data v2.csv
+data/players_clean.csv
 __pycache__/
 .DS_Store
 .venv/
-02_cricket-toss/data/*.json
-02_cricket-toss/data/*.zip
+day-07_cricket-toss/data/*.json
+day-07_cricket-toss/data/*.zip

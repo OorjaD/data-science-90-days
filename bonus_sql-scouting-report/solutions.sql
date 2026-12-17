@@ -1,4 +1,4 @@
--- Part 3 · Solutions  (try exercises.md and mini_project.md yourself first!)
+-- Scouting report · Solutions  (try exercises.md and mini_project.md yourself first!)
 
 -- 1. Fix the lookup: after editing the CSV and reloading, this returns no rows.
 SELECT p.nationality, COUNT(*) AS players

@@ -1,16 +1,14 @@
 -- =====================================================================
--- PART 1 - EXPLORE        (roadmap Days 1-5)
--- tables, rows, columns, data types · SELECT / WHERE / ORDER BY
--- DISTINCT / LIMIT / aliases · COUNT SUM AVG MIN MAX · GROUP BY / HAVING
+-- DAY 4 - SQL BASICS
+-- tables, rows, columns, data types · SELECT / WHERE / ORDER BY · DISTINCT / LIMIT / aliases
 --
 -- How to use: open fifa.db in DB Browser for SQLite -> "Execute SQL" tab.
 -- Run ONE step at a time (select the query, press Ctrl/Cmd + Enter).
 -- Read the comment, guess the answer, THEN run it.
 -- =====================================================================
 
-
 -- ---------------------------------------------------------------------
--- STEP 1 · What is a table?   (Day 1)
+-- STEP 1 · What is a table?
 -- A table = a squad sheet. Each ROW is one player. Each COLUMN is one
 -- fact about that player (age, club, rating...).
 -- ---------------------------------------------------------------------
@@ -28,13 +26,13 @@ SELECT name, type FROM pragma_table_info('raw_players');
 
 
 -- ---------------------------------------------------------------------
--- STEP 2 · Data types: build a friendlier working table   (Day 1)
+-- STEP 2 · Data types: build a friendlier working table
 -- We keep raw_players untouched (always keep the raw data!) and create
 -- "players" with:
 --   * snake_case column names (no spaces or symbols like "↓OVA" or "W/F")
 --   * real INTEGER types for numbers we want to do maths on
 -- Columns that still look messy (Value "€103.5M", Height "5'10\"") stay
--- TEXT for now - we fix those in Part 2.
+-- TEXT for now - we fix those on Day 6.
 -- ---------------------------------------------------------------------
 DROP TABLE IF EXISTS players;
 
@@ -79,7 +77,7 @@ LIMIT 3;
 
 
 -- ---------------------------------------------------------------------
--- STEP 3 · SELECT, WHERE, ORDER BY   (Day 2)
+-- STEP 3 · SELECT, WHERE, ORDER BY
 -- SELECT = which columns · FROM = which table
 -- WHERE  = which rows    · ORDER BY = in what order
 -- ---------------------------------------------------------------------
@@ -113,7 +111,7 @@ LIMIT 10;
 
 
 -- ---------------------------------------------------------------------
--- STEP 4 · DISTINCT, LIMIT, aliases, expressions   (Day 3)
+-- STEP 4 · DISTINCT, LIMIT, aliases, expressions
 -- ---------------------------------------------------------------------
 
 -- 4a. DISTINCT removes repeats: which nationalities are in the game?
@@ -137,72 +135,3 @@ SELECT full_name,
 FROM players
 ORDER BY card_avg DESC
 LIMIT 10;
-
-
--- ---------------------------------------------------------------------
--- STEP 5 · Aggregates: COUNT, SUM, AVG, MIN, MAX   (Day 4)
--- An aggregate squashes many rows into ONE number.
--- ---------------------------------------------------------------------
-SELECT COUNT(*)              AS players,
-       COUNT(DISTINCT club)  AS clubs,
-       ROUND(AVG(age), 1)    AS avg_age,
-       MIN(ova)              AS lowest_ova,
-       MAX(ova)              AS highest_ova,
-       ROUND(AVG(ova), 1)    AS avg_ova
-FROM players;
-
--- 5a. Try to add up every player's market value...
---     You get 0 - because "€103.5M" is TEXT, not a number.
---     Keep this in mind: it's exactly why Part 2 (cleaning) exists.
-SELECT SUM(value) AS total_value_attempt, MIN(value), MAX(value)
-FROM players;
-
-
--- ---------------------------------------------------------------------
--- STEP 6 · GROUP BY and HAVING   (Day 5)
--- GROUP BY = one result row per group (per nation, per position...).
--- WHERE  filters ROWS  before grouping.
--- HAVING filters GROUPS after grouping (so it can use COUNT, AVG...).
--- ---------------------------------------------------------------------
-
--- 6a. How many players per position, and how good are they on average?
-SELECT best_position,
-       COUNT(*)           AS players,
-       ROUND(AVG(ova), 1) AS avg_ova
-FROM players
-GROUP BY best_position
-ORDER BY avg_ova DESC;
-
--- 6b. Strongest nations - but only nations with enough players to be fair.
---     Full dataset: try HAVING COUNT(*) >= 50.  Sample data: >= 1 is fine.
-SELECT nationality,
-       COUNT(*)           AS players,
-       ROUND(AVG(ova), 1) AS avg_ova,
-       MAX(ova)           AS best_ova
-FROM players
-GROUP BY nationality
-HAVING COUNT(*) >= 1
-ORDER BY avg_ova DESC
-LIMIT 15;
-
--- 6c. WHERE + GROUP BY + HAVING together:
---     among players aged 23 or under (WHERE), which positions have
---     an average potential of 80+ (HAVING)?
-SELECT best_position,
-       COUNT(*)           AS young_players,
-       ROUND(AVG(pot), 1) AS avg_potential
-FROM players
-WHERE age <= 23
-GROUP BY best_position
-HAVING AVG(pot) >= 80
-ORDER BY avg_potential DESC;
-
-
--- ---------------------------------------------------------------------
--- CLIFFHANGER -> Part 2
--- Look at these columns. Could you sort by height? Sum the wages?
--- Group by club? Not yet. That's what cleaning is for.
--- ---------------------------------------------------------------------
-SELECT club, contract, height, weight, value, wage, weak_foot, hits
-FROM players
-LIMIT 8;

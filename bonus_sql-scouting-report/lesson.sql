@@ -1,15 +1,15 @@
 -- =====================================================================
--- PART 3 - ANALYSE        (roadmap Days 6-7, 10-11, 14)
+-- PART 3 - ANALYSE
 -- INNER / LEFT / FULL JOIN · subqueries vs CTEs
 -- window functions: ROW_NUMBER, RANK, running totals · mini-project
 --
--- Run Part 1 and Part 2 first (they create players_final).
--- BigQuery (Days 12-13) lives in bigquery.md in this folder.
+-- Run Days 4, 5 and 6 first (they create players_final).
+-- BigQuery lives in bigquery.md in this folder.
 -- =====================================================================
 
 
 -- ---------------------------------------------------------------------
--- STEP 1 · Meet the second table   (Day 6)
+-- STEP 1 · Meet the second table
 -- nation_confederation maps a country to its football confederation
 -- (UEFA = Europe, CONMEBOL = South America, CAF = Africa, AFC = Asia,
 --  CONCACAF = North/Central America, OFC = Oceania).
@@ -83,7 +83,7 @@ LIMIT 15;
 
 
 -- ---------------------------------------------------------------------
--- STEP 5 · Subqueries vs CTEs   (Day 10)
+-- STEP 5 · Subqueries vs CTEs
 -- Question: which players are better than their own club's average?
 -- ---------------------------------------------------------------------
 
@@ -108,7 +108,7 @@ ORDER BY above_avg_by DESC;
 
 
 -- ---------------------------------------------------------------------
--- STEP 6 · Window functions   (Day 11)
+-- STEP 6 · Window functions
 -- A window function calculates across related rows WITHOUT squashing
 -- them into one row (unlike GROUP BY).
 --   OVER (PARTITION BY x ORDER BY y)  =  "within each x, ordered by y"
@@ -157,7 +157,7 @@ ORDER BY club, ova DESC;
 
 
 -- ---------------------------------------------------------------------
--- STEP 7 · Mini-project   (Day 14)
+-- STEP 7 · Mini-project
 -- You're a scout. Answer the 5 questions in mini_project.md yourself
 -- first - solutions are in solutions.sql. Here's question 1 as a
 -- worked example:

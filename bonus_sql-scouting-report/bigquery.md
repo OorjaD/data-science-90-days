@@ -1,13 +1,13 @@
-# Bonus · Same SQL, in the cloud: BigQuery  (roadmap Days 12–13)
+# Bonus · Same SQL, in the cloud: BigQuery
 
 Everything so far ran on your laptop (SQLite). Companies keep data in a **cloud data warehouse** like BigQuery. Good news: ~90% of what you wrote transfers.
 
 ## 1. Set up the free sandbox (no credit card)
 1. Go to the BigQuery page in the Google Cloud console and follow the sandbox prompts to create a project.
 2. Sandbox limits: 10 GB storage + 1 TB of queries per month, and **tables auto-delete after 60 days**.
-3. The sandbox does **not** allow DML (`UPDATE`, `DELETE`, `INSERT`). That's why we clean with a read-only CTE below — the same style as the Part 2 challenge.
+3. The sandbox does **not** allow DML (`UPDATE`, `DELETE`, `INSERT`). That's why we clean with a read-only CTE below — the same style as Day 6.
 
-## 2. Warm up on a public dataset (Day 12)
+## 2. Warm up on a public dataset
 BigQuery ships with public datasets in the `bigquery-public-data` project. Before you run anything, look at the **"This query will process X MB"** estimate in the top right — that's what counts against your 1 TB.
 
 ```sql
@@ -19,7 +19,7 @@ ORDER BY total DESC
 LIMIT 10;
 ```
 
-## 3. Load your FIFA data (Day 13)
+## 3. Load your FIFA data
 **Option A — upload the clean table**
 1. Run `python setup/export_clean.py` → creates `data/players_clean.csv`.
 2. In BigQuery: your project → **Create dataset** → name it `fifa`.
@@ -69,9 +69,9 @@ SELECT
   END AS value_eur
 FROM base;
 ```
-Compare with Part 2: `REGEXP_EXTRACT` replaces a whole page of `SUBSTR`/`INSTR`. Your turn: add weight and wage.
+Compare with Day 6: `REGEXP_EXTRACT` replaces a whole page of `SUBSTR`/`INSTR`. Your turn: add weight and wage.
 
-## 6. Partitioning and clustering (concepts, Day 13)
+## 6. Partitioning and clustering (concepts)
 On 18k rows you won't feel a difference — on billions of rows it decides your bill.
 
 - **Partitioning** splits a table into chunks, usually by date. A query with `WHERE joined_date >= '2020-01-01'` only reads the matching chunks.

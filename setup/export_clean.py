@@ -1,6 +1,6 @@
 """
-Export the cleaned table (players_final, created in Part 2) to data/players_clean.csv
-so you can upload it to BigQuery (see part3_analyse/bigquery.md).
+Export the cleaned table (players_final, created on Day 6) to data/players_clean.csv
+so you can upload it to BigQuery (see bonus_sql-scouting-report/bigquery.md).
 
 Usage (from the repo root):
     python setup/export_clean.py
@@ -14,7 +14,7 @@ conn = sqlite3.connect(ROOT / "fifa.db")
 try:
     cur = conn.execute("SELECT * FROM players_final")
 except sqlite3.OperationalError:
-    raise SystemExit("players_final not found - run Part 1 and Part 2 lessons first.")
+    raise SystemExit("players_final not found - run the Day 4, 5 and 6 lessons first.")
 
 out = ROOT / "data" / "players_clean.csv"
 with open(out, "w", newline="", encoding="utf-8") as f:

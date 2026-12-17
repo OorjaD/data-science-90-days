@@ -1,9 +1,9 @@
 -- =====================================================================
--- PART 2 - CLEAN          (roadmap Days 8-10)
+-- PART 2 - CLEAN
 -- duplicates · NULL vs empty · string functions · CASE WHEN · COALESCE
 -- numeric conversions · date strings · CTEs · data-quality checks
 --
--- Run Part 1 first (it creates the "players" table).
+-- Run Day 4 first (it creates the "players" table).
 -- Golden rule of cleaning: LOOK before you CHANGE.
 -- Every fix below is: (1) a SELECT that previews the change,
 --                     (2) the UPDATE that applies it,
@@ -49,7 +49,7 @@ SELECT id, COUNT(*) FROM players_clean GROUP BY id HAVING COUNT(*) > 1;
 
 
 -- ---------------------------------------------------------------------
--- STEP 2 · Empty text vs NULL   (Day 8)
+-- STEP 2 · Empty text vs NULL
 -- When a CSV is imported, an empty cell becomes '' (empty text), NOT NULL.
 -- NULL means "unknown". COUNT(column) skips NULLs but counts ''.
 -- ---------------------------------------------------------------------
@@ -79,7 +79,7 @@ FROM players_clean;
 
 
 -- ---------------------------------------------------------------------
--- STEP 3 · Strings: the invisible characters in "club"   (Day 9)
+-- STEP 3 · Strings: the invisible characters in "club"
 -- The club names start with hidden line breaks: '\n\n\n\nFC Something'.
 -- char(10) = new line, char(13) = carriage return, char(9) = tab.
 -- ---------------------------------------------------------------------
@@ -105,7 +105,7 @@ LIMIT 10;
 
 
 -- ---------------------------------------------------------------------
--- STEP 4 · CASE WHEN: split "contract" into useful columns   (Day 8)
+-- STEP 4 · CASE WHEN: split "contract" into useful columns
 -- The contract column mixes 3 formats:
 --   '2017 ~ 2025'            -> normal contract (start ~ end)
 --   'Jun 30, 2021 On Loan'   -> on loan, returns on that date
@@ -155,7 +155,7 @@ LIMIT 10;
 
 
 -- ---------------------------------------------------------------------
--- STEP 5 · Numbers hiding in text: height and weight   (Day 9)
+-- STEP 5 · Numbers hiding in text: height and weight
 -- Height comes as '183cm' OR feet'inches like 5'10"
 -- Weight comes as '78kg'  OR '159lbs'
 -- 1 ft = 30.48 cm · 1 in = 2.54 cm · 1 kg = 2.20462 lbs
@@ -239,7 +239,7 @@ SET value_eur = CAST(CASE
         ELSE CAST(REPLACE(release_clause, '€', '') AS REAL)
     END AS INTEGER);
 
--- 6c. Remember SUM(value) = 0 in Part 1? Try again.
+-- 6c. Remember SUM(value) = 0 on Day 5? Try again.
 SELECT SUM(value_eur)                AS total_market_value_eur,
        printf('€%,d', SUM(value_eur)) AS pretty,
        MAX(wage_eur)                 AS top_weekly_wage_eur
@@ -272,7 +272,7 @@ WHERE hits IS NULL;
 
 
 -- ---------------------------------------------------------------------
--- STEP 8 · Date text -> real dates   (Day 9)
+-- STEP 8 · Date text -> real dates
 -- 'Jul 1, 2017' isn't a date SQL understands. ISO format is: '2017-07-01'.
 -- We pull out month, day and year with string functions, then glue them
 -- back together with printf().
@@ -296,9 +296,9 @@ LIMIT 8;
 
 
 -- ---------------------------------------------------------------------
--- STEP 9 · A CTE to build the final tidy table   (Day 10)
+-- STEP 9 · A CTE to build the final tidy table
 -- WITH name AS (query) lets you name a step and use it like a table.
--- Here: keep only clean, typed columns - this is what Part 3 uses.
+-- Here: keep only clean, typed columns - this is what the scouting report uses.
 -- ---------------------------------------------------------------------
 DROP TABLE IF EXISTS players_final;
 
@@ -334,5 +334,5 @@ SELECT 'club still has \n',    SUM(INSTR(club, char(10)) > 0) FROM players_final
 UNION ALL
 SELECT 'contract not parsed',  SUM(contract_status = 'Contract' AND contract_end IS NULL) FROM players_final;
 
--- Done! players_final is clean. On to Part 3.
+-- Done! players_final is clean. On to the scouting report (bonus_sql-scouting-report).
 SELECT COUNT(*) AS clean_rows FROM players_final;

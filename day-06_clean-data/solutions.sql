@@ -1,4 +1,4 @@
--- Part 2 · Solutions  (try exercises.md yourself first!)
+-- Day 6 · Solutions  (try exercises.md yourself first!)
 
 -- 1. Loan watch
 SELECT full_name, club, contract, loan_date_end

@@ -7,7 +7,7 @@ Usage (run from the repo root):
 
 Creates two tables:
     raw_players          every column from the CSV, stored as TEXT, exactly as it is in the file (messy on purpose)
-    nation_confederation a small lookup table we JOIN to in Part 3
+    nation_confederation a small lookup table we JOIN to in the scouting report
 
 Only uses the Python standard library - nothing to install.
 """
@@ -54,7 +54,7 @@ def main():
 
     print(f"Loaded {players_csv.name}: {n_rows:,} rows x {n_cols} columns -> table raw_players")
     print(f"Loaded {LOOKUP_FILE.name}: {n_lookup} rows -> table nation_confederation")
-    print(f"Database: {DB_PATH.name}  (open it in DB Browser for SQLite, or run: python setup/run_sql.py part1_explore/lesson.sql)")
+    print(f"Database: {DB_PATH.name}  (open it in DB Browser for SQLite, or run: python setup/run_sql.py day-04_sql-basics/lesson.sql)")
 
 
 if __name__ == "__main__":

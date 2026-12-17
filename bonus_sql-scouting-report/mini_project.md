@@ -1,4 +1,4 @@
-# Mini-project · The Scouting Report  (roadmap Day 14)
+# Mini-project · The Scouting Report
 
 You're a data analyst at a club. The sporting director wants answers by Friday. Answer each question with **one SQL query**, then write **one sentence** about what it means.
 
